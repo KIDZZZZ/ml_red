@@ -1,0 +1,8 @@
+# torch — предустановленный в Colab/Kaggle (CUDA-сборка)
+transformers==4.53.0
+trl==0.19.0
+peft==0.16.0
+bitsandbytes==0.46.0
+accelerate>=1.6.0
+datasets>=3.2,<4.0
+scikit-learn==1.7.2
